@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Principles</title>
+  <style>
+    :root { --bg: #f9f7f4; --surface: #ffffff; --border: #e8e3dc; --text: #1a1a1a; --text-muted: #6b6560; --accent: #2d6a4f; --accent-light: #eaf4ee; --tag-bg: #f0ece6; --tag-text: #5a524a; --number: #c8b89a; --shadow: 0 1px 3px rgba(0,0,0,0.07); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #141414; --surface: #1f1f1f; --border: #2e2e2e; --text: #e8e4de; --text-muted: #888076; --accent: #52b788; --accent-light: #1a2e25; --tag-bg: #2a2520; --tag-text: #a89f94; --number: #5a4e3a; } }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 17px; padding-bottom: 60px; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 28px 20px 20px; position: sticky; top: 0; z-index: 100; }
+    header h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.3px; }
+    header p.subtitle { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+    nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 20px; background: var(--bg); border-bottom: 1px solid var(--border); scrollbar-width: none; }
+    nav a { flex-shrink: 0; text-decoration: none; font-size: 13px; font-weight: 500; color: var(--text-muted); background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 5px 14px; }
+    main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+    section { margin-top: 40px; }
+    .section-header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border); }
+    .section-icon { font-size: 20px; } .section-title { font-size: 18px; font-weight: 700; } .section-count { font-size: 12px; color: var(--text-muted); background: var(--tag-bg); border-radius: 10px; padding: 2px 8px; margin-left: auto; }
+    .principle { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 14px; margin-bottom: 12px; box-shadow: var(--shadow); }
+    .principle-top { display: flex; align-items: flex-start; gap: 12px; }
+    .principle-number { font-size: 13px; font-weight: 700; color: var(--number); min-width: 26px; padding-top: 2px; }
+    .principle-content { flex: 1; } .principle-title { font-size: 16px; font-weight: 600; line-height: 1.4; margin-bottom: 4px; }
+    .principle-body { font-size: 15px; color: var(--text-muted); line-height: 1.65; margin-top: 6px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .tag { font-size: 11px; font-weight: 500; color: var(--tag-text); background: var(--tag-bg); border-radius: 6px; padding: 3px 8px; }
+    .principle-meta { font-size: 11px; color: var(--number); margin-top: 10px; }
+    .subtopic { display: flex; align-items: center; gap: 8px; margin: 24px 0 12px; }
+    .subtopic-label { font-size: 12px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: var(--accent); }
+    .subtopic-line { flex: 1; height: 1px; background: var(--border); }
+    .callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; margin-bottom: 20px; font-size: 14px; color: var(--text-muted); }
+    footer { text-align: center; font-size: 12px; color: var(--text-muted); padding: 40px 20px 20px; }
+  </style>
+</head>
+<body>
+<header><h1>My Principles</h1><p class="subtitle">A living document — updated as I learn</p></header>
+<nav><a href="#thinking">Thinking</a><a href="#work">Work</a><a href="#trading">Trading</a><a href="#money">Money</a><a href="#relationships">Relationships</a><a href="#health">Health</a><a href="#misc">Misc</a></nav>
+<main>
+  <section id="thinking">
+    <div class="section-header"><span class="section-icon">🧠</span><span class="section-title">Thinking</span><span class="section-count">3 principles</span></div>
+    <div class="callout">How I try to reason, form beliefs, and update them.</div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">T1</span><div class="principle-content"><div class="principle-title">Be wrong fast</div><div class="principle-body">Seek disconfirming evidence before confirming evidence. The goal isn't to be right — it's to get to truth faster. Strong opinions, loosely held.</div><div class="tags"><span class="tag">#epistemics</span><span class="tag">#decisions</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">T2</span><div class="principle-content"><div class="principle-title">Separate the problem from your identity</div><div class="principle-body">If you're attached to being right, you'll defend bad ideas. Your beliefs are hypotheses, not who you are.</div><div class="tags"><span class="tag">#ego</span><span class="tag">#epistemics</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">T3</span><div class="principle-content"><div class="principle-title">Most arguments are about definitions, not facts</div><div class="principle-body">Before debating, ask: are we using the same words to mean the same things? Often the disagreement evaporates once you define terms.</div><div class="tags"><span class="tag">#communication</span><span class="tag">#clarity</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+  <section id="work">
+    <div class="section-header"><span class="section-icon">⚡</span><span class="section-title">Work</span><span class="section-count">3 principles</span></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">W1</span><div class="principle-content"><div class="principle-title">Default to fewer, better things</div><div class="principle-body">A long to-do list is a sign of unclear thinking. The best work comes from choosing 1–2 things that truly matter and ignoring the rest.</div><div class="tags"><span class="tag">#focus</span><span class="tag">#priorities</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">W2</span><div class="principle-content"><div class="principle-title">Clarity of output > hours of effort</div><div class="principle-body">Nobody cares how hard you worked. They care what exists at the end. Optimize for output quality, not time invested.</div><div class="tags"><span class="tag">#output</span><span class="tag">#leverage</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">W3</span><div class="principle-content"><div class="principle-title">Boredom is information</div><div class="principle-body">When you're consistently bored by your work, it's a signal — either the work isn't matched to your strengths, or you've mastered it and need a bigger challenge.</div><div class="tags"><span class="tag">#career</span><span class="tag">#self-awareness</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+  <section id="trading">
+    <div class="section-header"><span class="section-icon">📈</span><span class="section-title">Trading</span><span class="section-count">1 principle</span></div>
+    <div class="subtopic"><span class="subtopic-label">XAUUSD</span><span class="subtopic-line"></span></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">TR1</span><div class="principle-content"><div class="principle-title">Price respects round numbers and reacts to critical daily moves</div><div class="principle-body">XAUUSD gravitates toward psychological levels — numbers ending in 50s and 100s (e.g. 3150, 3200) act as natural resistance or support. Similarly, a ~2% intraday move in either direction is a signal that something significant is happening — treat it as a potential turning point, not a trend to chase.</div><div class="tags"><span class="tag">#levels</span><span class="tag">#price-action</span><span class="tag">#risk</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="subtopic"><span class="subtopic-label">Real Day Trading</span><span class="subtopic-line"></span></div>
+  </section>
+  <section id="money">
+    <div class="section-header"><span class="section-icon">💰</span><span class="section-title">Money</span><span class="section-count">2 principles</span></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">M1</span><div class="principle-content"><div class="principle-title">Wealth is what you don't spend</div><div class="principle-body">Income is not wealth. Wealth is the gap between what you earn and what you consume. Widening that gap is the only variable fully in your control.</div><div class="tags"><span class="tag">#saving</span><span class="tag">#wealth</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">M2</span><div class="principle-content"><div class="principle-title">Don't confuse price with value</div><div class="principle-body">The expensive option is not always the best. The cheap option is not always a bargain. Ask what you're actually getting, not what it signals.</div><div class="tags"><span class="tag">#spending</span><span class="tag">#value</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+  <section id="relationships">
+    <div class="section-header"><span class="section-icon">🤝</span><span class="section-title">Relationships</span><span class="section-count">2 principles</span></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">R1</span><div class="principle-content"><div class="principle-title">Be the person who shows up</div><div class="principle-body">Most relationships decay through neglect, not conflict. A text, a visit, remembering something — these compound over years into loyalty nothing else can buy.</div><div class="tags"><span class="tag">#friendship</span><span class="tag">#consistency</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">R2</span><div class="principle-content"><div class="principle-title">Give people their charitable interpretation first</div><div class="principle-body">Before assuming someone was rude, dismissive, or dishonest — assume they're distracted, stressed, or miscommunicating. You'll be right more often than not, and wrong less badly.</div><div class="tags"><span class="tag">#empathy</span><span class="tag">#judgment</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+  <section id="health">
+    <div class="section-header"><span class="section-icon">🏃</span><span class="section-title">Health</span><span class="section-count">2 principles</span></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">H1</span><div class="principle-content"><div class="principle-title">Sleep is not a trade-off</div><div class="principle-body">Cutting sleep to get more done is borrowing from tomorrow with high interest. Almost every health and performance metric degrades. Protect it first, build everything else around it.</div><div class="tags"><span class="tag">#sleep</span><span class="tag">#performance</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">H2</span><div class="principle-content"><div class="principle-title">Consistency beats intensity</div><div class="principle-body">A 20-minute walk every day beats a 2-hour gym session every 10 days. The boring habit that you actually do is infinitely better than the optimal habit you don't.</div><div class="tags"><span class="tag">#habits</span><span class="tag">#exercise</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+  <section id="misc">
+    <div class="section-header"><span class="section-icon">💡</span><span class="section-title">Misc</span><span class="section-count">2 principles</span></div>
+    <div class="callout">Things that don't fit neatly elsewhere but feel true.</div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">X1</span><div class="principle-content"><div class="principle-title">Regret is asymmetric</div><div class="principle-body">You'll forget most of the things you were afraid to do. You'll remember — and regret — the ones you didn't try. When uncertain, bias toward doing.</div><div class="tags"><span class="tag">#decisions</span><span class="tag">#risk</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+    <div class="principle"><div class="principle-top"><span class="principle-number">X2</span><div class="principle-content"><div class="principle-title">You're the average of your inputs, not your intentions</div><div class="principle-body">What you read, watch, listen to, and who you spend time with shapes your thinking more than any self-improvement plan. Curate your environment relentlessly.</div><div class="tags"><span class="tag">#environment</span><span class="tag">#influence</span></div><div class="principle-meta">Added June 2026</div></div></div></div>
+  </section>
+</main>
+<footer>Last updated: June 2026 · This document belongs to Vivek</footer>
+</body>
+</html>
